@@ -1,0 +1,141 @@
+.photo
+{
+  width: 150px;
+  height: 150px;       
+  border-radius: 50%; 
+  object-fit: cover;
+  margin-top:2%;
+  margin-left:2%;
+  border: 3px solid #e2e8f0;
+}
+
+.profile_header {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding: 40px 44px;
+  background-color: #ffffff;
+  border: 1.5px solid #cbd5e1;      
+  border-radius: 16px;               
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  max-width: 1200px;
+  margin: 28px auto;
+  width:94%;
+}
+
+.profile_info h1
+{
+  margin:0;
+  font-size: 2.6rem;
+}
+
+.profile_info p
+{
+  margin:0;
+  margin-top:2%;
+  line-height: 1.6;
+  max-width: 95ch;
+  font-size:110%;
+}
+
+body 
+{
+  margin: 0;
+  min-height: 100%;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #0f172a;
+  background-color: #f1f5f9;
+  padding: 40px 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.card {
+  max-width: 1200px;
+  margin: 28px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  width:94%;
+}
+
+.grid {
+  background-color: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 34px 38px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  min-height: 360px;
+}
+
+.grid h2 {
+  margin: 0 0 16px 0;
+  font-size: 1.55rem;
+  color: #0f172a;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.grid p
+{
+  line-height: 1.5;
+  margin: 4px 0;
+}
+.contact_box {
+  max-width: 1200px;
+  width: 94%;
+  margin: 28px auto;
+  background-color: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 26px 38px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  text-align: center;
+}
+
+.contact_box h2 {
+  margin: 0 0 18px 0;
+  font-size: 1.45rem;
+  color: #0f172a;
+}
+
+.contact_links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.contact_links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.contact_links a:hover {
+  transform: scale(1.1);
+}
+
+.contact_links img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+}
+
+.location_text {
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: #475569;
+  padding-left: 14px;
+  border-left: 1.5px solid #cbd5e1;
+}
